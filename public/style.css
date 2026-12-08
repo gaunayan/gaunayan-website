@@ -45,7 +45,17 @@ header {
   display: flex;
   align-items: center;
   gap: 12px;
-  color: var(--gold);
+  color: #c49a58;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  color: #f8efdc;
+}
   text-decoration: none;
   font-size: 23px;
   font-weight: bold;
