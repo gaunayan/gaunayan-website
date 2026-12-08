@@ -420,3 +420,59 @@ footer a {
     bottom: 12px;
   }
 }
+
+/* GAU NAYAN TRUST SECTION */
+
+#why-choose-us {
+  background: var(--cream);
+  text-align: center;
+}
+
+.trust-container {
+  max-width: 1100px;
+  margin: 35px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.trust-card {
+  background: var(--light-cream);
+  padding: 30px 22px;
+  border: 1px solid var(--gold);
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(50,29,14,0.08);
+  transition: 0.3s;
+}
+
+.trust-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(50,29,14,0.15);
+}
+
+.trust-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.trust-card h3 {
+  color: var(--brown);
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.trust-card p {
+  color: var(--text);
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .trust-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .trust-card {
+    padding: 25px 18px;
+  }
+}
